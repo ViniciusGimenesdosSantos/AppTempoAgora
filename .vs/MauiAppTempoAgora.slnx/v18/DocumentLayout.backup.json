@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\tiago\\desktop\\mauiapphotel2\\mauiapptempoagora\\mauiapptempoagora\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Services\\DataService.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\Services\\DataService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T14:05:58.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\AppShell.xaml",
+              "RelativeToolTip": "MauiAppTempoAgora\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T12:40:58.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "MauiAppTempoAgora\\Platforms\\Android\\AndroidManifest.xml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-11T12:17:08.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:05:11.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppTempoAgora\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T11:40:06.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\tiago\\Desktop\\MauiAppHotel2\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\MainPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:11:15.41Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
