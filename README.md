@@ -1,6 +1,6 @@
 # MauiAppTempoAgora
 
-Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Desenvolvimento Mobile da FATEC Jahu. Consulta a previsão do tempo de uma cidade usando a API do **OpenWeatherMap**, obtém a localização atual do usuário via **Geolocalização/Geocoding** e exibe um mapa de vento embutido (Windy) através de **WebView**.
+Aplicativo desenvolvido em **.NET MAUI** para a disciplina de Programação para Dispositivos Móveis II da FATEC Jahu. Consulta a previsão do tempo de uma cidade usando a API do **OpenWeatherMap**, obtém a localização atual do usuário via **Geolocalização/Geocoding** e exibe um mapa de vento embutido (Windy) através de **WebView**.
 
 ## Funcionamento do App
 
